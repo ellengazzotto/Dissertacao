@@ -10,8 +10,8 @@ Scripts em Python (scikit-learn, statsmodels, pandas) que recalculam os modelos,
 ## Como rodar
 
 ```bash
-python3 analise_neves.py <caminho_para_base.xlsx> <saida.json>
-python3 analise_desmat.py <caminho_para_base.xlsx> <saida_desmat.json>
+python3 analise_neves.py ../dados/base_tratada_desmatamento_norte_final.xlsx resultados/resultados_neves.json
+python3 analise_desmat.py ../dados/base_tratada_desmatamento_norte_final.xlsx resultados/resultados_desmat.json
 ```
 
 - `analise_neves.py`: análise completa, com área acumulada (AD) como alvo.
@@ -24,3 +24,8 @@ A base deve ter a aba `Base_tratada` com as colunas Estado, Ano, DESMAT e as 13 
 - Sementes fixas (`random_state=42`).
 - A DESP_ORCAM entra em R$ correntes, como está na base; não há deflacionamento no script.
 - As grades de GridSearch são as definidas no próprio script.
+
+## Arquivos
+
+- `../dados/base_tratada_desmatamento_norte_final.xlsx`: base usada nos scripts.
+- `resultados/resultados_neves.json` e `resultados/resultados_desmat.json`: saídas geradas pelos dois scripts.
