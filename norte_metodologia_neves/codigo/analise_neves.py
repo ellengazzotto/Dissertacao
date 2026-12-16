@@ -164,14 +164,15 @@ for uf in ESTADOS:
     real = g["AD"].values.astype(float)
     curve = rf_curves[uf]
     best = choose_trend(years, curve)
-    tr = best
     hw0 = holt(real)
+    hw5 = holt(real, seasonal="add", periods=5)
     hw10 = holt(real, seasonal="add", periods=10)
     res["projecao"][uf] = {
         "funcao": best["func"], "r2_RF": best["r2"],
         "real_2025": float(real[-1]),
         "ls_2050": best["y2050"],
         "hw0_2050": float(hw0[-1]),
+        "hw5_2050": float(hw5[-1]),
         "hw10_2050": float(hw10[-1]),
         "rf_curve_last": float(curve[-1]),
     }
@@ -184,6 +185,7 @@ res["projecao"]["Norte"] = {
     "funcao": bn["func"], "r2_RF": bn["r2"], "real_2025": float(norte_real[-1]),
     "ls_2050": bn["y2050"],
     "hw0_2050": float(holt(norte_real)[-1]),
+    "hw5_2050": float(holt(norte_real, seasonal="add", periods=5)[-1]),
     "hw10_2050": float(holt(norte_real, seasonal="add", periods=10)[-1]),
     "rf_curve_last": float(norte_curve[-1]),
 }
@@ -206,7 +208,6 @@ for uf in ESTADOS + ["Norte"]:
                 m.fit(Xu[tr_i], yu[tr_i]); pred[te_i] = m.predict(Xu[te_i])
             curves_val.append(pred)
         curve_v = np.sum(curves_val, axis=0)
-        yv_real = norte_real[mask]
         target = norte_real[-1]
         forecast_base = norte_real[mask]
     else:
@@ -222,12 +223,12 @@ for uf in ESTADOS + ["Norte"]:
         target = real_all[-1]
         forecast_base = yu
     yrs_v = years[mask]
-    tv = yrs_v - 2000.0
     cands = {}
     bestv = choose_trend(yrs_v, curve_v, horizon=50)
     if bestv is not None:
         cands[f"{bestv['func']} (curva RF)"] = float(bestv["f"](25.0))
     cands["Holt-Winters sem sazonalidade"] = float(holt(forecast_base, h=2)[-1])
+    cands["Holt-Winters saz. 5"] = float(holt(forecast_base, seasonal="add", periods=5, h=2)[-1])
     cands["Holt-Winters saz. 10"] = float(holt(forecast_base, seasonal="add", periods=10, h=2)[-1])
     errs = {k: abs(v - target) / target * 100 for k, v in cands.items()}
     bestk = min(errs, key=errs.get)

@@ -29,3 +29,8 @@ A base deve ter a aba `Base_tratada` com as colunas Estado, Ano, DESMAT e as 13 
 
 - `../dados/base_tratada_desmatamento_norte_final.xlsx`: base usada nos scripts.
 - `resultados/resultados_neves.json` e `resultados/resultados_desmat.json`: saídas geradas pelos dois scripts.
+
+## Versão final
+
+- Holt-Winters em três variantes: sem sazonalidade, com sazonalidade de 5 anos e com sazonalidade de 10 anos. Na validação de 2025, a de 5 anos entra como candidata.
+- Resultados em `resultados/resultados_neves.json` correspondem ao documento.

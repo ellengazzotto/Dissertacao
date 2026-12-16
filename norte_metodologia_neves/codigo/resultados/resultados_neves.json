@@ -80,9 +80,9 @@
      "max_features": 0.5,
      "min_samples_leaf": 1
     },
-    "mae": 579.7193128571427,
+    "mae": 579.7193128571428,
     "sd_err": 557.2042021432878,
-    "mae_pct_mean": 0.0933224908012142,
+    "mae_pct_mean": 0.09332249080121423,
     "r2": 0.9321004516125517,
     "pred": [
      2610.8916666666664,
@@ -106,7 +106,7 @@
      7342.489583333332,
      8218.549166666668,
      9870.879,
-     10163.681666666667,
+     10163.681666666665,
      10248.745,
      10616.305,
      9854.51
@@ -419,9 +419,9 @@
      "max_features": 0.5,
      "min_samples_leaf": 1
     },
-    "mae": 3954.447183333332,
-    "sd_err": 3995.2450737850627,
-    "mae_pct_mean": 0.062373338134622404,
+    "mae": 3954.447183333333,
+    "sd_err": 3995.2450737850622,
+    "mae_pct_mean": 0.062373338134622425,
     "r2": 0.9597125630955636,
     "pred": [
      23625.505,
@@ -433,7 +433,7 @@
      43117.865,
      54664.79675,
      48181.62333333333,
-     54665.61758333334,
+     54665.617583333325,
      59235.5625,
      65303.40900000001,
      64208.56400000001,
@@ -2087,8 +2087,9 @@
    "funcao": "Parábola",
    "r2_RF": 0.9545404774413243,
    "real_2025": 11905.0,
-   "ls_2050": 23309.748511302256,
+   "ls_2050": 23309.748511302223,
    "hw0_2050": 23869.511407585742,
+   "hw5_2050": 20585.230409410087,
    "hw10_2050": 21611.480994619767,
    "rf_curve_last": 9854.51
   },
@@ -2098,6 +2099,7 @@
    "real_2025": 25739.0,
    "ls_2050": 49301.21997703458,
    "hw0_2050": 50214.000041261315,
+   "hw5_2050": 54024.48871448012,
    "hw10_2050": 54574.608530828926,
    "rf_curve_last": 17537.645
   },
@@ -2107,6 +2109,7 @@
    "real_2025": 788.0,
    "ls_2050": 1501.754074871795,
    "hw0_2050": 1265.7475695797543,
+   "hw5_2050": 1241.5250898974514,
    "hw10_2050": 1430.6997553040098,
    "rf_curve_last": 651.8366666666666
   },
@@ -2114,8 +2117,9 @@
    "funcao": "Parábola",
    "r2_RF": 0.9832426126223617,
    "real_2025": 105037.0,
-   "ls_2050": 148940.82756967295,
+   "ls_2050": 148940.82756967307,
    "hw0_2050": 156514.64236680913,
+   "hw5_2050": 159367.3644830536,
    "hw10_2050": 182873.15309641964,
    "rf_curve_last": 98221.86
   },
@@ -2125,6 +2129,7 @@
    "real_2025": 37542.0,
    "ls_2050": 50185.7289885174,
    "hw0_2050": 43266.99991068245,
+   "hw5_2050": 44639.198713466314,
    "hw10_2050": 36228.31932286009,
    "rf_curve_last": 36615.09
   },
@@ -2134,6 +2139,7 @@
    "real_2025": 6660.0,
    "ls_2050": 16565.5281393534,
    "hw0_2050": 13238.116583739906,
+   "hw5_2050": 13197.837896293571,
    "hw10_2050": 13441.906584941245,
    "rf_curve_last": 5973.695
   },
@@ -2143,6 +2149,7 @@
    "real_2025": 1983.0,
    "ls_2050": 2226.6590063754647,
    "hw0_2050": 2749.06669773128,
+   "hw5_2050": 2469.992962366532,
    "hw10_2050": 1749.1822722346878,
    "rf_curve_last": 1885.03
   },
@@ -2150,8 +2157,9 @@
    "funcao": "Parábola",
    "r2_RF": 0.9874616063586945,
    "real_2025": 189654.0,
-   "ls_2050": 288868.81311136554,
+   "ls_2050": 288868.8131113655,
    "hw0_2050": 287854.0001255572,
+   "hw5_2050": 339092.8875548242,
    "hw10_2050": 329122.89804000454,
    "rf_curve_last": 170739.66666666666
   }
@@ -2161,11 +2169,13 @@
    "previsoes_2025": {
     "Parábola (curva RF)": 9950.373218893677,
     "Holt-Winters sem sazonalidade": 12338.789288957862,
+    "Holt-Winters saz. 5": 12310.687470325609,
     "Holt-Winters saz. 10": 12054.415874537866
    },
    "erros_pct": {
     "Parábola (curva RF)": 16.4185365905613,
     "Holt-Winters sem sazonalidade": 3.643757152102995,
+    "Holt-Winters saz. 5": 3.4077065966031834,
     "Holt-Winters saz. 10": 1.255068244753182
    },
    "melhor": "Holt-Winters saz. 10",
@@ -2176,11 +2186,13 @@
    "previsoes_2025": {
     "Parábola (curva RF)": 20362.267704686616,
     "Holt-Winters sem sazonalidade": 27015.64944162286,
+    "Holt-Winters saz. 5": 26517.979435943427,
     "Holt-Winters saz. 10": 26097.32202401176
    },
    "erros_pct": {
     "Parábola (curva RF)": 20.88943741137334,
     "Holt-Winters sem sazonalidade": 4.959980735937137,
+    "Holt-Winters saz. 5": 3.0264557129003737,
     "Holt-Winters saz. 10": 1.3921365399267995
    },
    "melhor": "Holt-Winters saz. 10",
@@ -2191,11 +2203,13 @@
    "previsoes_2025": {
     "Linear (curva RF)": 810.927182806324,
     "Holt-Winters sem sazonalidade": 777.1986365303247,
+    "Holt-Winters saz. 5": 778.4756860933979,
     "Holt-Winters saz. 10": 795.2593523953075
    },
    "erros_pct": {
     "Linear (curva RF)": 2.9095409652695468,
     "Holt-Winters sem sazonalidade": 1.3707314047811252,
+    "Holt-Winters saz. 5": 1.2086692774875711,
     "Holt-Winters saz. 10": 0.9212376136176996
    },
    "melhor": "Holt-Winters saz. 10",
@@ -2206,11 +2220,13 @@
    "previsoes_2025": {
     "Parábola (curva RF)": 98089.50228933747,
     "Holt-Winters sem sazonalidade": 107286.30722226096,
+    "Holt-Winters saz. 5": 107593.88611744904,
     "Holt-Winters saz. 10": 106488.23633820708
    },
    "erros_pct": {
     "Parábola (curva RF)": 6.614333721129249,
     "Holt-Winters sem sazonalidade": 2.1414427508982192,
+    "Holt-Winters saz. 5": 2.4342718446347904,
     "Holt-Winters saz. 10": 1.3816429812419206
    },
    "melhor": "Holt-Winters saz. 10",
@@ -2221,11 +2237,13 @@
    "previsoes_2025": {
     "Linear (curva RF)": 37716.71240612649,
     "Holt-Winters sem sazonalidade": 38687.00003992021,
+    "Holt-Winters saz. 5": 40024.58506870819,
     "Holt-Winters saz. 10": 38952.38540885243
    },
    "erros_pct": {
     "Linear (curva RF)": 0.46537852572183486,
     "Holt-Winters sem sazonalidade": 3.0499175321512197,
+    "Holt-Winters saz. 5": 6.612820490938659,
     "Holt-Winters saz. 10": 3.756820118407201
    },
    "melhor": "Linear (curva RF)",
@@ -2236,26 +2254,30 @@
    "previsoes_2025": {
     "Parábola (curva RF)": 5916.081321287406,
     "Holt-Winters sem sazonalidade": 6412.552820486171,
+    "Holt-Winters saz. 5": 6427.729400685811,
     "Holt-Winters saz. 10": 6316.4886697213315
    },
    "erros_pct": {
     "Parábola (curva RF)": 11.169950130819723,
     "Holt-Winters sem sazonalidade": 3.7154231158232554,
+    "Holt-Winters saz. 5": 3.487546536249084,
     "Holt-Winters saz. 10": 5.1578277819619895
    },
-   "melhor": "Holt-Winters sem sazonalidade",
-   "erro_melhor_pct": 3.7154231158232554,
+   "melhor": "Holt-Winters saz. 5",
+   "erro_melhor_pct": 3.487546536249084,
    "real_2025": 6660.0
   },
   "TO": {
    "previsoes_2025": {
     "Logarítmica (curva RF)": 1866.7856012217499,
     "Holt-Winters sem sazonalidade": 1982.6231849284843,
+    "Holt-Winters saz. 5": 2003.2024121660547,
     "Holt-Winters saz. 10": 2043.9384624426632
    },
    "erros_pct": {
     "Logarítmica (curva RF)": 5.860534482009588,
     "Holt-Winters sem sazonalidade": 0.019002272895395536,
+    "Holt-Winters saz. 5": 1.0187802403456747,
     "Holt-Winters saz. 10": 3.07304399610001
    },
    "melhor": "Holt-Winters sem sazonalidade",
@@ -2264,17 +2286,19 @@
   },
   "Norte": {
    "previsoes_2025": {
-    "Parábola (curva RF)": 172316.5530581793,
+    "Parábola (curva RF)": 172316.55305817933,
     "Holt-Winters sem sazonalidade": 194192.0001679659,
+    "Holt-Winters saz. 5": 191486.01646779635,
     "Holt-Winters saz. 10": 193839.43336794814
    },
    "erros_pct": {
-    "Parábola (curva RF)": 9.1416194447893,
+    "Parábola (curva RF)": 9.141619444789285,
     "Holt-Winters sem sazonalidade": 2.392778516649208,
+    "Holt-Winters saz. 5": 0.9659782908856905,
     "Holt-Winters saz. 10": 2.206878509257983
    },
-   "melhor": "Holt-Winters saz. 10",
-   "erro_melhor_pct": 2.206878509257983,
+   "melhor": "Holt-Winters saz. 5",
+   "erro_melhor_pct": 0.9659782908856905,
    "real_2025": 189654.0
   }
  }
